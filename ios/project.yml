@@ -1,0 +1,29 @@
+name: WatchLink
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  WatchLink:
+    type: application
+    platform: iOS
+    sources:
+      - WatchLink
+    info:
+      path: WatchLink/Info.plist
+      properties:
+        CFBundleDisplayName: WatchLink
+        UILaunchScreen: {}
+        NSBluetoothAlwaysUsageDescription: "Нужен для связи с вашими Android-часами"
+        NSBluetoothPeripheralUsageDescription: "Нужен для связи с вашими Android-часами"
+        UIBackgroundModes:
+          - bluetooth-peripheral
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.watchlink
+        SWIFT_VERSION: "5.0"
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGN_IDENTITY: ""
